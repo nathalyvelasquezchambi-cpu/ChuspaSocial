@@ -1,130 +1,80 @@
-# Capítulo 11. Guía del moderador
+# 11. Guía del moderador
 
-## 1. Propósito y qué aprenderás en este capítulo
+## 1. Propósito
 
-Este capítulo tiene como propósito orientar a docentes y moderadores en la revisión de reportes de contenido dentro de ChuspaSocial.
+Esta guía explica cómo un moderador puede revisar los reportes realizados por los usuarios y gestionar el contenido reportado en ChuspaSocial.
 
-Al finalizar esta guía, el usuario podrá:
-- Identificar los reportes pendientes de revisión.
-- Comprender el contexto de un reporte.
-- Diferenciar entre ocultar contenido y descartar un reporte.
-- Registrar una decisión de moderación.
-- Comprobar el estado del contenido después de una intervención.
+## 2. Requisitos previos
 
-### Requisitos previos
+- Tener una cuenta de usuario en Moodle.
+- Tener permisos de moderador.
+- Haber iniciado sesión en la plataforma.
+- Tener acceso al módulo de moderación de ChuspaSocial.
 
-- Tener acceso a ChuspaSocial dentro de Moodle 4.5.
-- Contar con una cuenta autorizada para realizar tareas de moderación.
-- Tener acceso al módulo de moderación.
+## 3. Acceso al módulo de moderación
 
-## 2. Explicación detallada paso a paso
+1. Iniciar sesión en Moodle.
+2. Ingresar al espacio donde se encuentra ChuspaSocial.
+3. Abrir la opción de moderación, si está disponible para la cuenta.
+4. Revisar los reportes pendientes.
 
-### 2.1. Acceso al módulo de moderación
+## 4. Revisión de reportes
 
-El moderador debe ingresar a ChuspaSocial desde Moodle 4.5 y localizar el acceso a la sección de moderación.
+1. Abrir la lista de reportes pendientes.
+2. Seleccionar un reporte.
+3. Leer el motivo indicado por el usuario.
+4. Revisar la publicación y su contexto.
+5. Determinar si corresponde tomar una medida.
 
-La ruta exacta de acceso debe comprobarse en la instalación de desarrollo antes de publicar esta guía.
+## 5. Acciones de moderación
 
-### 2.2. Revisión de reportes pendientes
+El moderador debe distinguir entre las siguientes acciones:
 
-En la bandeja de moderación se deben revisar los reportes disponibles.
+- *Ocultar contenido:* se utiliza cuando corresponde retirar una publicación de la vista de los usuarios.
+- *Descartar reporte:* se utiliza cuando, después de revisar el caso, se determina que el reporte no requiere una medida.
 
-Para cada reporte se debe comprobar:
-- El contenido reportado.
-- El motivo indicado por quien realizó el reporte.
-- El contexto de la publicación.
-- La información disponible para tomar una decisión.
+La acción debe elegirse después de revisar el contenido y su contexto.
 
-*Captura 1: Bandeja de reportes pendientes*
+## 6. Ejemplos de revisión
 
-Pendiente de insertar una captura real del navegador mostrando la bandeja de reportes de moderation.php.
+### Ejemplo 1: Publicación que requiere revisión
 
-### 2.3. Decisión de moderación
+1. El moderador abre un reporte pendiente.
+2. Revisa la publicación señalada y el motivo del reporte.
+3. Si confirma que corresponde ocultarla, selecciona la acción de ocultar contenido.
+4. Comprueba el resultado en la plataforma.
 
-El moderador debe evaluar el contenido y decidir qué acción corresponde.
+*Resultado esperado:* la publicación deja de mostrarse en el muro, si la acción se ejecuta correctamente.
 
-- *Ocultar contenido:* cuando la revisión determina que el contenido debe dejar de estar visible.
-- *Descartar un reporte:* cuando la revisión determina que el reporte no justifica una intervención.
+### Ejemplo 2: Reporte que no requiere una medida
 
-La acción exacta y sus consecuencias deben verificarse en la instalación actual.
+1. El moderador abre un reporte pendiente.
+2. Lee el motivo y revisa el contexto de la publicación.
+3. Si determina que no corresponde ocultar el contenido, descarta el reporte.
+4. Comprueba que el reporte ya no figure como pendiente.
 
-### 2.4. Registro de la decisión
+*Resultado esperado:* el reporte queda atendido sin ocultar la publicación, si la acción se ejecuta correctamente.
 
-Después de evaluar el reporte, el moderador debe utilizar la acción disponible en la interfaz y comprobar que el sistema registre el resultado.
+## 7. Errores frecuentes y recomendaciones
 
-*Captura 2: Acción de moderación*
+- *No aparece la opción de moderación:* comprobar que la cuenta tenga los permisos necesarios.
+- *No se puede abrir un reporte:* actualizar la página y volver a ingresar.
+- *No se refleja una acción:* comprobar el estado del reporte y actualizar la página.
+- *Recomendación:* revisar siempre el contexto antes de tomar una decisión.
+- *Recomendación:* no ocultar contenido sin una revisión previa.
 
-Pendiente de insertar una captura real de una acción ejecutada en ChuspaSocial.
+## 8. Documentación relacionada
 
-### 2.5. Verificación del resultado
+- [Manual de usuario](../README.md)
+- [Reportar contenido inapropiado](../10-reportar-contenido-inapropiado/README.md)
+- [Guía del administrador Moodle](../12-guia-del-administrador-moodle/README.md)
 
-Después de la intervención, se debe comprobar el estado actualizado del reporte y verificar si el contenido oculto dejó de aparecer en el muro.
+## 9. Evidencias
 
-*Captura 3: Historial o estado actualizado*
+Las capturas de pantalla deben obtenerse con ChuspaSocial funcionando en Moodle 4.5. Se requieren evidencias reales de:
 
-Pendiente de insertar una captura real del historial o estado actualizado de moderación.
+1. La lista de reportes pendientes.
+2. La revisión y acción de moderación.
+3. El estado actualizado después de atender el reporte.
 
-## 3. Ejemplos completos de principio a fin
-
-Los siguientes son escenarios ilustrativos. Los resultados deben confirmarse mediante pruebas reales antes de publicarlos como ejemplos verificados.
-
-### Ejemplo 1. Reporte de una publicación inapropiada
-
-*Datos de entrada:*
-- Tipo de contenido: publicación.
-- Motivo: contenido inapropiado.
-- Usuario reportante: participante de la comunidad.
-
-*Pasos:*
-1. Ingresar al módulo de moderación.
-2. Localizar el reporte correspondiente.
-3. Revisar la publicación y su contexto.
-4. Evaluar si corresponde ocultar el contenido.
-5. Registrar la decisión mediante la opción disponible.
-6. Comprobar el estado del reporte.
-7. Verificar la visibilidad de la publicación en el muro.
-
-*Resultado esperado:* el estado final debe coincidir con la acción registrada por el sistema.
-
-### Ejemplo 2. Reporte que no requiere intervención
-
-*Datos de entrada:*
-- Tipo de contenido: publicación.
-- Motivo: reporte considerado no justificado.
-- Usuario reportante: participante de la comunidad.
-
-*Pasos:*
-1. Ingresar al módulo de moderación.
-2. Localizar el reporte.
-3. Leer el motivo y revisar el contenido.
-4. Comprobar el contexto de la publicación.
-5. Determinar si corresponde descartar el reporte.
-6. Registrar la decisión.
-7. Verificar el estado final del reporte.
-
-*Resultado esperado:* el reporte debe reflejar la decisión registrada sin asumir cambios no realizados en el contenido.
-
-## 4. Errores frecuentes y consejos prácticos
-
-| Problema | Recomendación |
-|---|---|
-| No se puede acceder a moderación | Comprobar los permisos de la cuenta. |
-| No se encuentra un reporte | Revisar la bandeja y su estado. |
-| No se comprende el motivo del reporte | Leer el contenido y su contexto antes de decidir. |
-| No se confirma una decisión | Comprobar el estado actualizado antes de repetir la acción. |
-
-Consejos prácticos:
-- Revisar cuidadosamente cada reporte.
-- Evitar decisiones apresuradas.
-- Comprobar el resultado después de cada intervención.
-- Mantener un trato respetuoso con los participantes.
-
-## 5. Navegación del manual
-
-- [Índice del manual](../README.md)
-- [Capítulo anterior: Reportar contenido inapropiado](../10-reportar-contenido-inapropiado/README.md)
-- [Capítulo siguiente: Guía del administrador Moodle](../12-guia-del-administrador-moodle/README.md)
-
----
-
-*Nota:* Esta guía debe validarse con el funcionamiento real de ChuspaSocial en Moodle 4.5 antes de considerarse terminada. Las capturas deben ser imágenes PNG auténticas obtenidas durante las pruebas.
+*Nota:* estas evidencias quedan pendientes de obtener en un entorno Moodle 4.5. No se presentan imágenes simuladas como evidencia real.
